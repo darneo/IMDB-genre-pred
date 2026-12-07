@@ -1,0 +1,10 @@
+# Большие данные (>100 МБ, GitHub не принимает). Пересобираются скриптом build_imdb_dataset.py
+data/raw/
+data/imdb_genres.csv
+data/cache_wikipedia.jsonl
+data/wikidata_titles.json
+data/build_log.txt
+data/*.part
+
+__pycache__/
+.ipynb_checkpoints/
